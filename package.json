@@ -1,0 +1,7 @@
+{
+  "name": "nightshift-tagline",
+  "version": "1.0.0",
+  "description": "One tagline for Nightshift, the agent that measures the real x402 agent-payments economy on-chain",
+  "type": "module",
+  "license": "MIT"
+}
